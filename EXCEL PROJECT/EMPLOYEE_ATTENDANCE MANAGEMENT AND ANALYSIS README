@@ -9,3 +9,34 @@ PROJECT OBJECTIVES
 .Calculate attendance summaries.
 .Improve employee records management.
 .Support data-driven decision-making
+
+
+TOOLS USED
+.Microsoft Excel
+.Excel Tables
+.Excel Formulas and functions
+.Data Sorting and filtering
+.Conditional formatting
+.Data Analysis Techniques
+
+
+
+EXCEL FUNCTIONS AND TECHNIQUES
+IF- Evaluating attendance conditions
+COUNTIF-Counting attendance cartegories
+SUMIF- Calculating totals based on criteria
+AVERAGE- Calculating average attendance
+VLOOKUP- Retrieving employee information
+XLOOKUP- Searching and retrieving employee records
+Conditional formatting- Highlighting attendance information
+
+
+PROJECT DELIVERABLE
+An Excel workbook containing employee attendance records and analysis
+
+
+AUTHOR
+Gideon Otieno Okello
+Aspiring Data Analyst/ Microsoft Excel/ SQL/ Data Management
+
+Github:https:github.com/gedionokellorn-b
